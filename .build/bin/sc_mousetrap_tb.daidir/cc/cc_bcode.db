@@ -1,0 +1,2 @@
+sid mousetrap_tb
+bcid 0 0 WIDTH,1 CALL_ARG_VAL,2,2 CALL_ARG_VAL,3,2 XNOR RET

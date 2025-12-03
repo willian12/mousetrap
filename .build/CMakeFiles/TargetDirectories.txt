@@ -1,0 +1,7 @@
+/home/willian12/桌面/mousetrap/build/CMakeFiles/edit_cache.dir
+/home/willian12/桌面/mousetrap/build/CMakeFiles/rebuild_cache.dir
+/home/willian12/桌面/mousetrap/build/tb/CMakeFiles/edit_cache.dir
+/home/willian12/桌面/mousetrap/build/tb/CMakeFiles/rebuild_cache.dir
+/home/willian12/桌面/mousetrap/build/tb/mousetrap_tb/CMakeFiles/compile_mousetrap_tb.dir
+/home/willian12/桌面/mousetrap/build/tb/mousetrap_tb/CMakeFiles/edit_cache.dir
+/home/willian12/桌面/mousetrap/build/tb/mousetrap_tb/CMakeFiles/rebuild_cache.dir

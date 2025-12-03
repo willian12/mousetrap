@@ -1,0 +1,181 @@
+3        
+0 common/common_defs.svh
+0 /home/synopsys/vcs/O-2018.09-SP2/etc/systemverilog/common/common_defs.svh
+0 /home/willian12/桌面/mousetrap/src/common/common_defs.svh
+48
++define+DISABLE_COVERAGE
++define+VCS_COMPATIBLE_COVERAGE
++incdir+/home/willian12/桌面/mousetrap/src
++incdir+/home/willian12/桌面/mousetrap/src/design
++incdir+/home/willian12/桌面/mousetrap/tb
++itf+/home/synopsys/vcs/O-2018.09-SP2/linux64/lib/vcsdp_lite.tab
++systemverilogext+.sv
++v2k
++vcsd1
++vpi
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -DVCS -O -I/home/synopsys/vcs/O-2018.09-SP2/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -Wl,--no-as-needed -rdynamic
+-Mobjects= /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/libvirsim.so /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/liberrorinf.so /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/libsnpsmalloc.so /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/libvfs.so
+-Mout=/home/willian12/桌面/mousetrap/build/bin/sc_mousetrap_tb
+-Msaverestoreobj=/home/synopsys/vcs/O-2018.09-SP2/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/home/synopsys/vcs/O-2018.09-SP2/include
+-P
+-Xvcs_run_simv=1
+-assert
+-cm
+-debug_access+r+w+nomemcbk
+-debug_region+cell
+-fsdb
+-full64
+-gen_obj
+-o /home/willian12/桌面/mousetrap/build/bin/sc_mousetrap_tb
+-picarchive
+-sverilog
+-timescale=1ns/1ps
+/home/synopsys/vcs/O-2018.09-SP2/linux64/bin/vcs1
+/home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/verdi.tab
+/home/willian12/桌面/mousetrap/src/design/common/basic_gate/d_latch_ctr.sv
+/home/willian12/桌面/mousetrap/src/design/common/basic_gate/xnor_gate.sv
+/home/willian12/桌面/mousetrap/src/design/mousetrap/mousetrap.sv
+/home/willian12/桌面/mousetrap/tb/mousetrap_tb/mousetrap_tb.sv
+enable_diag
+line+cond+fsm+tgl
+110
+sysc_uni_pwd=/home/willian12/桌面/mousetrap/build
+XMODIFIERS=@im=fcitx
+XILINX_VIVADO=/home/willian12/Xilinx/Vivado/2024.1
+XILINX_HLS=/home/willian12/Xilinx/Vitis_HLS/2024.1
+XDG_SESSION_TYPE=x11
+XDG_SESSION_DESKTOP=ubuntu
+XDG_SESSION_CLASS=user
+XDG_RUNTIME_DIR=/run/user/1000
+XDG_MENU_PREFIX=gnome-
+XDG_DATA_DIRS=/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop
+XDG_CURRENT_DESKTOP=Unity
+XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
+XAUTHORITY=/run/user/1000/gdm/Xauthority
+WINDOWPATH=2
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+VSCODE_GIT_IPC_HANDLE=/run/user/1000/vscode-git-31201a5184.sock
+VSCODE_GIT_ASKPASS_NODE=/usr/share/code/code
+VSCODE_GIT_ASKPASS_MAIN=/usr/share/code/resources/app/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VMR_MODE_FLAG=64
+VERDI_HOME=/home/synopsys/verdi/Verdi_O-2018.09-SP2
+VCS_MX_HOME=/home/synopsys/vcs/O-2018.09-SP2
+VCS_MODE_FLAG=64
+VCS_HOME=/home/synopsys/vcs/O-2018.09-SP2
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH_OVERRIDE=linux
+VCS_ARCH=linux64
+UVM_HOME=/home/willian12/uvm-1.1d
+USERNAME=willian12
+UNAME=/bin/uname
+TOOL_HOME=/home/synopsys/vcs/O-2018.09-SP2/linux64
+TERM_PROGRAM_VERSION=1.106.2
+TERM_PROGRAM=vscode
+SYSTEMD_EXEC_PID=2229
+SYSTEMC_LIBDIR=/home/willian12/libs/systemc/lib
+SYSTEMC_INCLUDE=/home/willian12/libs/systemc/include
+SYSTEMC_HOME=/home/willian12/libs/systemc
+SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+SNPS_VCS_INTERNAL_UBUNTU_PRE_LDFLAGS= -no-pie 
+SESSION_MANAGER=local/willian12-System-Product-Name:@/tmp/.ICE-unix/2202,unix/willian12-System-Product-Name:/tmp/.ICE-unix/2202
+SDL_IM_MODULE=fcitx
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+SCL_HOME=/home/synopsys/scl/2018.06
+QT_IM_MODULE=fcitx
+QT_ACCESSIBILITY=1
+QTWEBENGINE_DICTIONARIES_PATH=/usr/share/hunspell-bdic/
+PYTHON_BASIC_REPL=1
+PYTHONSTARTUP=/home/willian12/.config/Code/User/workspaceStorage/b1673e41790c97a34f0c29e2dd9dfc19/ms-python.python/pythonrc.py
+PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig:
+OVA_UUM=0
+ORIGINAL_XDG_CURRENT_DESKTOP=ubuntu:GNOME
+MFLAGS=-s
+MEMORY_PRESSURE_WRITE=c29tZSAyMDAwMDAgMjAwMDAwMAA=
+MEMORY_PRESSURE_WATCH=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure
+MANAGERPID=1897
+MAKE_TERMOUT=/dev/pts/13
+MAKE_TERMERR=/dev/pts/13
+MAKELEVEL=3
+MAKEFLAGS=s
+LESSOPEN=| /usr/bin/lesspipe %s
+LESSCLOSE=/usr/bin/lesspipe %s %s
+LC_ALL=C
+JOURNAL_STREAM=9:16096
+JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+INVOCATION_ID=0a783911555b4b99be45279c2374043c
+GTK_MODULES=gail:atk-bridge
+GTK_IM_MODULE=fcitx
+GTK3_MODULES=xapp-gtk3-module
+GSM_SKIP_SSH_AGENT_WORKAROUND=true
+GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+GNOME_SHELL_SESSION_MODE=ubuntu
+GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+GJS_DEBUG_TOPICS=JS ERROR;JS LOG
+GJS_DEBUG_OUTPUT=stderr
+GIT_ASKPASS=/usr/share/code/resources/app/extensions/git/dist/askpass.sh
+GIO_LAUNCHED_DESKTOP_FILE_PID=2915
+GIO_LAUNCHED_DESKTOP_FILE=/usr/share/applications/code.desktop
+GDMSESSION=ubuntu
+GDK_BACKEND=x11
+DVT_VSCODE_WORKSPACES_HOME=/home/willian12/.dvt/vscode/workspaces
+DVT_VSCODE_HOME=/home/willian12/.dvt/vscode
+DVT_USER_DIR=/home/willian12/.dvt
+DVT_SIMLOG_PROCESSOR=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/platform/linux_64/bin/dvt_simlog_processor.sh
+DVT_SCRIPTS_HOME=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/platform/linux_64/bin
+DVT_RUNTIME_REGISTRY_LOCATION=/home/willian12/.dvt/vscode/runtime
+DVT_RUNTIME_LATEST_REGISTRY_ENTRY_LOCATION=/home/willian12/.dvt/vscode/runtime/latest.pid
+DVT_PYTHON_BIN=/home/willian12/.dvt/python_runtimes/866a2c6f7d9d5154523db2887c55fb59/python/bin/python3.10
+DVT_PREDEFINED_PROJECTS_TARGET=/home/willian12/dvt_predefined_projects_target
+DVT_PREDEFINED_PROJECTS=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/common/predefined_projects
+DVT_MCP_SH=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/platform/linux_64/bin/dvt_mcp.sh
+DVT_LS_SH=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/platform/linux_64/bin/dvt_ls.sh
+DVT_LS_REGISTRY_DIR=/home/willian12/.dvt/ls/registry
+DVT_LS_LOGS_DIR=/home/willian12/.dvt/ls/logs
+DVT_JAVA_HOME=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/platform/linux_64/jdk
+DVT_HOME=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home
+DVT_CODE_SH=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/platform/linux_64/bin/dvt_code.sh
+DVT_CODE_INTEGRATED_TERMINAL=true
+DVT_CODE_BIN=/usr/share/code/bin/code
+DVT_BATCH_HOME=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/common/batch
+DVE_HOME=/home/synopsys/vcs/O-2018.09-SP2
+DESKTOP_SESSION=ubuntu
+DEFAULT_PREDEFINED_PROJECTS=/home/willian12/.vscode/extensions/amiq.dvt-25.3.21-linux-x64/dvt_home/common/predefined_projects
+DEBUGINFOD_URLS=https://debuginfod.ubuntu.com 
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+COLORTERM=truecolor
+CLUTTER_IM_MODULE=fcitx
+CLUTTER_DISABLE_MIPMAPPED_TEXT=1
+CHROME_DESKTOP=code.desktop
+0
+8
+1764765952 /home/willian12/桌面/mousetrap/src/design/common/common_defs.svh
+1764765776 /home/willian12/桌面/mousetrap/tb/mousetrap_tb/mousetrap_tb.sv
+1764765560 /home/willian12/桌面/mousetrap/src/design/mousetrap/mousetrap.sv
+1764765622 /home/willian12/桌面/mousetrap/src/design/common/basic_gate/xnor_gate.sv
+1764765622 /home/willian12/桌面/mousetrap/src/design/common/basic_gate/d_latch_ctr.sv
+1551421444 /home/synopsys/vcs/O-2018.09-SP2/include/cm_vcsd.tab
+1550753332 /home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/verdi.tab
+1551421246 /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/vcsdp_lite.tab
+4
+1551422344 /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/libvirsim.so
+1551421792 /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/liberrorinf.so
+1551421768 /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/libsnpsmalloc.so
+1551421789 /home/synopsys/vcs/O-2018.09-SP2/linux64/lib/libvfs.so
+1764766087 /home/willian12/桌面/mousetrap/build/bin/sc_mousetrap_tb.daidir
+-1 partitionlib
